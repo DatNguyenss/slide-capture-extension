@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Google Drive PDF Capture",
+  "description": "Capture rendered PDF pages from Google Drive preview and save them as a PDF.",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://drive.google.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Capture Drive PDF"
+  }
+}
